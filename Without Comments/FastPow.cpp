@@ -1,4 +1,4 @@
-ll FastPow(ll a,ll b){
+ll BinPow(ll a,ll b){
     ll res=1;
     b%=mod;
     while(b>0) {
